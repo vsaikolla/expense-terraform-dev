@@ -7,7 +7,7 @@ terraform {
   }
   backend "s3" {
         bucket = "sainath-remote"
-        key = "expense-dev-instances"
+        key = "expense-dev-app-instances"
         region = "us-east-1"
         dynamodb_table = "sainath-locking"
     
